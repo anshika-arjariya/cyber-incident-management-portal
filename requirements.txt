@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+pandas>=2.0,<4
+plotly>=5.20,<7
+Werkzeug>=3.0,<4
+reportlab>=4.0,<5
+pytest>=8.0,<10
